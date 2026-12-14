@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Cruise Price Finder</title>
+<meta name="description" content="International cruise search and price comparison project for travelers from Argentina and Latin America.">
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f5f9;
+    color: #183047;
+    line-height: 1.7;
+}
+nav {
+    background: #08243c;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+button {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+header {
+    background: linear-gradient(135deg, #08243c, #007e9e);
+    color: white;
+    padding: 85px 20px;
+    text-align: center;
+}
+header h1 {
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+header p {
+    max-width: 760px;
+    margin: 20px auto;
+    font-size: 20px;
+}
+.status {
+    display: inline-block;
+    background: #ffffff22;
+    border: 1px solid #ffffff66;
+    border-radius: 30px;
+    padding: 5px 18px;
+    font-size: 14px;
+}
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+section {
+    margin-bottom: 45px;
+}
+h2 {
+    color: #075b79;
+    font-size: 28px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px #08243c0d;
+    border-top: 4px solid #008ca8;
+}
+.card h3 {
+    margin-top: 0;
+    color: #075b79;
+}
+.panel {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+.notice {
+    background: #e0edf4;
+    padding: 25px;
+    border-radius: 12px;
+}
+footer {
+    background: #08243c;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+[hidden] {
+    display: none !important;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="brand">⚓ Global Cruise Price Finder</div>
+    <div>
+        <button onclick="language('en')">English</button>
+        <button onclick="language('es')">Español</button>
+    </div>
+</nav>
+
+<div id="en">
+
+<header>
+    <span class="status">Project under development</span>
+    <h1>Explore more. Compare smarter.</h1>
+    <p>International cruise price comparison for travelers from Argentina and Latin America.</p>
+</header>
+
+<main>
+
+<section>
+    <h2>About our project</h2>
+    <p>Global Cruise Price Finder is an independent cruise search and price comparison project designed to help travelers discover competitive cruise offers across international cruise lines and travel agencies.</p>
+    <p>Our goal is to make cruise pricing more transparent by comparing total costs, cabin categories, passenger configurations and promotional benefits.</p>
+</section>
+
+<section>
+    <h2>Our planned features</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🌎 Worldwide cruises</h3>
+            <p>International itineraries, including transatlantic voyages, with departures within the next 24 months.</p>
+        </div>
+        <div class="card">
+            <h3>💰 Price comparison</h3>
+            <p>Comparison of cruise lines and travel agencies, including mandatory taxes and fees.</p>
+        </div>
+        <div class="card">
+            <h3>🚢 Cabin categories</h3>
+            <p>Inside, oceanview, balcony and other available cabin categories.</p>
+        </div>
+        <div class="card">
+            <h3>👥 Flexible occupancy</h3>
+            <p>Independent price comparisons for different passenger and cabin configurations.</p>
+        </div>
+        <div class="card">
+            <h3>🎁 Promotional benefits</h3>
+            <p>Identification of special offers, onboard credits, loyalty rewards and additional benefits.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Price tracking</h3>
+            <p>Planned daily price monitoring and historical price comparisons.</p>
+        </div>
+    </div>
+</section>
+
+<section class="panel">
+    <h2>Passenger configurations</h2>
+    <ul>
+        <li>One cabin for two adults.</li>
+        <li>One cabin for three adults.</li>
+        <li>One cabin for four adults.</li>
+        <li>Two cabins with two adults in each.</li>
+        <li>Two cabins: two adults and one adult.</li>
+    </ul>
+    <p>Each configuration will be compared independently to identify the most competitive available offer.</p>
+</section>
+
+<section>
+    <h2>Travel industry partnerships</h2>
+    <p>We are seeking authorized API integrations, product data feeds and affiliate partnerships with cruise lines and travel agencies that serve international customers, including residents of Argentina.</p>
+    <p>Our planned platform will refer potential customers to participating travel partners.</p>
+</section>
+
+<section class="notice">
+    <h2>Development status</h2>
+    <p>This project is currently under development. Live cruise searches, real-time prices and booking services are not yet available. No reservations or payments are processed on this website.</p>
+</section>
+
+</main>
+</div>
+
+<div id="es" hidden>
+
+<header>
+    <span class="status">Proyecto en desarrollo</span>
+    <h1>Explorá más. Compará mejor.</h1>
+    <p>Comparador internacional de precios de cruceros para viajeros de Argentina y Latinoamérica.</p>
+</header>
+
+<main>
+
+<section>
+    <h2>Sobre nuestro proyecto</h2>
+    <p>Global Cruise Price Finder es un proyecto independiente de búsqueda y comparación de precios de cruceros, diseñado para ayudar a los viajeros a encontrar ofertas competitivas entre distintas navieras y agencias internacionales.</p>
+    <p>Nuestro objetivo es ofrecer mayor transparencia comparando precios totales, categorías de cabinas, configuraciones de pasajeros y beneficios promocionales.</p>
+</section>
+
+<section>
+    <h2>Funcionalidades previstas</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🌎 Cruceros internacionales</h3>
+            <p>Itinerarios internacionales, incluyendo transatlánticos, con salidas dentro de los próximos 24 meses.</p>
+        </div>
+        <div class="card">
+            <h3>💰 Comparación de precios</h3>
+            <p>Comparación entre navieras y agencias, incluyendo impuestos y cargos obligatorios.</p>
+        </div>
+        <div class="card">
+            <h3>🚢 Categorías de cabinas</h3>
+            <p>Interiores, exteriores, balcones y otras categorías disponibles.</p>
+        </div>
+        <div class="card">
+            <h3>👥 Ocupación flexible</h3>
+            <p>Comparación independiente de precios para distintas configuraciones de pasajeros y cabinas.</p>
+        </div>
+        <div class="card">
+            <h3>🎁 Beneficios promocionales</h3>
+            <p>Identificación de ofertas, créditos a bordo, millas y beneficios adicionales.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Seguimiento de precios</h3>
+            <p>Monitoreo diario previsto y comparación histórica de precios.</p>
+        </div>
+    </div>
+</section>
+
+<section class="panel">
+    <h2>Configuraciones de pasajeros</h2>
+    <ul>
+        <li>Una cabina para dos adultos.</li>
+        <li>Una cabina para tres adultos.</li>
+        <li>Una cabina para cuatro adultos.</li>
+        <li>Dos cabinas con dos adultos en cada una.</li>
+        <li>Dos cabinas: una para dos adultos y otra para un adulto.</li>
+    </ul>
+    <p>Cada configuración será cotizada de forma independiente para identificar la oferta más conveniente disponible.</p>
+</section>
+
+<section>
+    <h2>Alianzas comerciales</h2>
+    <p>Buscamos integraciones autorizadas mediante APIs, fuentes de datos y programas de afiliación con navieras y agencias de viajes que acepten clientes internacionales, incluyendo residentes de Argentina.</p>
+    <p>Nuestra futura plataforma derivará potenciales clientes hacia las agencias participantes.</p>
+</section>
+
+<section class="notice">
+    <h2>Estado del proyecto</h2>
+    <p>Este proyecto se encuentra en desarrollo. Las búsquedas en vivo, los precios en tiempo real y los servicios de reserva todavía no están disponibles. Este sitio no procesa reservas ni pagos.</p>
+</section>
+
+</main>
+</div>
+
+<footer>
+    <strong>Global Cruise Price Finder</strong>
+    <p>Independent cruise price comparison project</p>
+    <p>Argentina · Latin America · Worldwide</p>
+    <p>© 2026 Global Cruise Price Finder</p>
+</footer>
+
+<script>
+function language(lang) {
+    document.getElementById("en").hidden = lang !== "en";
+    document.getElementById("es").hidden = lang !== "es";
+    document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
