@@ -1,286 +1,52 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Global Cruise Price Finder</title>
-<meta name="description" content="International cruise search and price comparison project for travelers from Argentina and Latin America.">
+<meta name="description" content="Private, non-commercial cruise price research project.">
 <style>
-* {
-    box-sizing: border-box;
-}
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f0f5f9;
-    color: #183047;
-    line-height: 1.7;
-}
-nav {
-    background: #08243c;
-    color: white;
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.brand {
-    font-size: 20px;
-    font-weight: bold;
-}
-button {
-    background: transparent;
-    color: white;
-    border: 1px solid white;
-    border-radius: 6px;
-    padding: 8px 15px;
-    cursor: pointer;
-}
-header {
-    background: linear-gradient(135deg, #08243c, #007e9e);
-    color: white;
-    padding: 85px 20px;
-    text-align: center;
-}
-header h1 {
-    font-size: clamp(32px, 5vw, 54px);
-    line-height: 1.2;
-    margin: 15px 0;
-}
-header p {
-    max-width: 760px;
-    margin: 20px auto;
-    font-size: 20px;
-}
-.status {
-    display: inline-block;
-    background: #ffffff22;
-    border: 1px solid #ffffff66;
-    border-radius: 30px;
-    padding: 5px 18px;
-    font-size: 14px;
-}
-main {
-    max-width: 1100px;
-    margin: auto;
-    padding: 40px 20px;
-}
-section {
-    margin-bottom: 45px;
-}
-h2 {
-    color: #075b79;
-    font-size: 28px;
-}
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-}
-.card {
-    background: white;
-    border-radius: 12px;
-    padding: 25px;
-    box-shadow: 0 4px 15px #08243c0d;
-    border-top: 4px solid #008ca8;
-}
-.card h3 {
-    margin-top: 0;
-    color: #075b79;
-}
-.panel {
-    background: white;
-    padding: 30px;
-    border-radius: 12px;
-}
-.notice {
-    background: #e0edf4;
-    padding: 25px;
-    border-radius: 12px;
-}
-footer {
-    background: #08243c;
-    color: white;
-    text-align: center;
-    padding: 30px 20px;
-    font-size: 14px;
-}
-[hidden] {
-    display: none !important;
-}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f0f5f9;color:#183047;line-height:1.7}nav{background:#08243c;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.brand{font-size:20px;font-weight:bold}button{background:transparent;color:white;border:1px solid white;border-radius:6px;padding:8px 15px;cursor:pointer}header{background:linear-gradient(135deg,#08243c,#007e9e);color:white;padding:85px 20px;text-align:center}header h1{font-size:clamp(32px,5vw,54px);line-height:1.2;margin:15px 0}header p{max-width:760px;margin:20px auto;font-size:20px}.status{display:inline-block;background:#ffffff22;border:1px solid #ffffff66;border-radius:30px;padding:5px 18px;font-size:14px}main{max-width:1100px;margin:auto;padding:40px 20px}section{margin-bottom:45px}h2{color:#075b79;font-size:28px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}.card{background:white;border-radius:12px;padding:25px;box-shadow:0 4px 15px #08243c0d;border-top:4px solid #008ca8}.card h3{margin-top:0;color:#075b79}.panel{background:white;padding:30px;border-radius:12px}.notice{background:#e0edf4;padding:25px;border-radius:12px}footer{background:#08243c;color:white;text-align:center;padding:30px 20px;font-size:14px}footer a{color:white}[hidden]{display:none!important}
 </style>
 </head>
 <body>
-
-<nav>
-    <div class="brand">⚓ Global Cruise Price Finder</div>
-    <div>
-        <button onclick="language('en')">English</button>
-        <button onclick="language('es')">Español</button>
-    </div>
-</nav>
-
+<nav><div class="brand">⚓ Global Cruise Price Finder</div><div><button onclick="language('en')">English</button> <button onclick="language('es')">Español</button></div></nav>
 <div id="en">
-
-<header>
-    <span class="status">Project under development</span>
-    <h1>Explore more. Compare smarter.</h1>
-    <p>International cruise price comparison for travelers from Argentina and Latin America.</p>
-</header>
-
+<header><span class="status">Personal project under development</span><h1>Explore more. Compare smarter.</h1><p>Private cruise price research for personal travel planning.</p></header>
 <main>
-
-<section>
-    <h2>About our project</h2>
-    <p>Global Cruise Price Finder is an independent cruise search and price comparison project designed to help travelers discover competitive cruise offers across international cruise lines and travel agencies.</p>
-    <p>Our goal is to make cruise pricing more transparent by comparing total costs, cabin categories, passenger configurations and promotional benefits.</p>
-</section>
-
-<section>
-    <h2>Our planned features</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>🌎 Worldwide cruises</h3>
-            <p>International itineraries, including transatlantic voyages, with departures within the next 24 months.</p>
-        </div>
-        <div class="card">
-            <h3>💰 Price comparison</h3>
-            <p>Comparison of cruise lines and travel agencies, including mandatory taxes and fees.</p>
-        </div>
-        <div class="card">
-            <h3>🚢 Cabin categories</h3>
-            <p>Inside, oceanview, balcony and other available cabin categories.</p>
-        </div>
-        <div class="card">
-            <h3>👥 Flexible occupancy</h3>
-            <p>Independent price comparisons for different passenger and cabin configurations.</p>
-        </div>
-        <div class="card">
-            <h3>🎁 Promotional benefits</h3>
-            <p>Identification of special offers, onboard credits, loyalty rewards and additional benefits.</p>
-        </div>
-        <div class="card">
-            <h3>📊 Price tracking</h3>
-            <p>Planned daily price monitoring and historical price comparisons.</p>
-        </div>
-    </div>
-</section>
-
-<section class="panel">
-    <h2>Passenger configurations</h2>
-    <ul>
-        <li>One cabin for two adults.</li>
-        <li>One cabin for three adults.</li>
-        <li>One cabin for four adults.</li>
-        <li>Two cabins with two adults in each.</li>
-        <li>Two cabins: two adults and one adult.</li>
-    </ul>
-    <p>Each configuration will be compared independently to identify the most competitive available offer.</p>
-</section>
-
-<section>
-    <h2>Travel industry partnerships</h2>
-    <p>We are seeking authorized API integrations, product data feeds and affiliate partnerships with cruise lines and travel agencies that serve international customers, including residents of Argentina.</p>
-    <p>Our planned platform will refer potential customers to participating travel partners.</p>
-</section>
-
-<section class="notice">
-    <h2>Development status</h2>
-    <p>This project is currently under development. Live cruise searches, real-time prices and booking services are not yet available. No reservations or payments are processed on this website.</p>
-</section>
-
-</main>
-</div>
-
+<section><h2>About the project</h2><p>Global Cruise Price Finder is an independent, non-commercial project operated by one individual for personal travel research. It aims to compare cruise prices using authorized data sources. It does not sell travel, refer customers for compensation or receive commissions.</p></section>
+<section><h2>Planned features</h2><div class="cards">
+<div class="card"><h3>🌎 Worldwide cruises</h3><p>Departures within 12 months, lasting 7–30 nights. South American itineraries are excluded except transatlantic voyages.</p></div>
+<div class="card"><h3>💰 Price comparison</h3><p>Reference prices and, when verified, mandatory taxes and charges.</p></div>
+<div class="card"><h3>🚢 Cabin categories</h3><p>Inside, oceanview, balcony and other available categories.</p></div>
+<div class="card"><h3>👥 Flexible occupancy</h3><p>Detailed passenger configurations compared on request when data is available.</p></div>
+<div class="card"><h3>🎁 Promotional benefits</h3><p>Identification of available offers and loyalty benefits.</p></div>
+<div class="card"><h3>📊 Price tracking</h3><p>Private daily reports and historical price records.</p></div></div></section>
+<section class="panel"><h2>Passenger configurations</h2><ul><li>One cabin for two adults.</li><li>One cabin for three adults.</li><li>One cabin for four adults.</li><li>Two cabins with two adults each.</li><li>Two cabins: two adults and one adult.</li></ul></section>
+<section class="notice"><h2>Development status</h2><p>The private automation is being tested. This public informational website does not provide live searches, bookings, payments or access to private reports.</p></section>
+<section class="panel" id="privacy"><h2>Privacy policy</h2><p>Effective December 14, 2026.</p><p>The website has no account registration, forms, advertising or analytics scripts added by the project. GitHub Pages hosts the website and may process technical request information under its own privacy policy.</p><p>The private application uses Google OAuth and the Google Drive API with the drive.file scope to create, read and update specific files used by the application, including cruise price spreadsheets and historical records. Google authorization is intended only for the project owner. The application does not request access to the owner's entire Drive, Gmail or contacts.</p><p>Google data is used solely to store and retrieve private cruise research reports. It is not sold, published, used for advertising or transferred to third parties for their independent purposes. Google Drive provides storage and GitHub Actions executes the private automation. OAuth credentials are stored in GitHub repository secrets, not on this website.</p><p>Reports are retained for personal historical comparisons until the owner deletes them. The owner can delete reports in Drive and revoke the application's access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. The project owner can be contacted through the support email shown on the Google OAuth consent screen.</p><p>The application's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></section>
+<section class="panel" id="terms"><h2>Terms of use</h2><p>This website is informational only. The project is for private, non-commercial research and is not a travel agency or booking service. Prices may be incomplete, outdated or subject to change. Confirm prices, eligibility, taxes and conditions directly with the relevant provider before booking. Data sources are subject to their own terms and permissions. No private reports or Google Drive data are made available to visitors.</p></section>
+</main></div>
 <div id="es" hidden>
-
-<header>
-    <span class="status">Proyecto en desarrollo</span>
-    <h1>Explorá más. Compará mejor.</h1>
-    <p>Comparador internacional de precios de cruceros para viajeros de Argentina y Latinoamérica.</p>
-</header>
-
+<header><span class="status">Proyecto personal en desarrollo</span><h1>Explorá más. Compará mejor.</h1><p>Investigación privada de precios de cruceros para planificar viajes personales.</p></header>
 <main>
-
-<section>
-    <h2>Sobre nuestro proyecto</h2>
-    <p>Global Cruise Price Finder es un proyecto independiente de búsqueda y comparación de precios de cruceros, diseñado para ayudar a los viajeros a encontrar ofertas competitivas entre distintas navieras y agencias internacionales.</p>
-    <p>Nuestro objetivo es ofrecer mayor transparencia comparando precios totales, categorías de cabinas, configuraciones de pasajeros y beneficios promocionales.</p>
-</section>
-
-<section>
-    <h2>Funcionalidades previstas</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>🌎 Cruceros internacionales</h3>
-            <p>Itinerarios internacionales, incluyendo transatlánticos, con salidas dentro de los próximos 24 meses.</p>
-        </div>
-        <div class="card">
-            <h3>💰 Comparación de precios</h3>
-            <p>Comparación entre navieras y agencias, incluyendo impuestos y cargos obligatorios.</p>
-        </div>
-        <div class="card">
-            <h3>🚢 Categorías de cabinas</h3>
-            <p>Interiores, exteriores, balcones y otras categorías disponibles.</p>
-        </div>
-        <div class="card">
-            <h3>👥 Ocupación flexible</h3>
-            <p>Comparación independiente de precios para distintas configuraciones de pasajeros y cabinas.</p>
-        </div>
-        <div class="card">
-            <h3>🎁 Beneficios promocionales</h3>
-            <p>Identificación de ofertas, créditos a bordo, millas y beneficios adicionales.</p>
-        </div>
-        <div class="card">
-            <h3>📊 Seguimiento de precios</h3>
-            <p>Monitoreo diario previsto y comparación histórica de precios.</p>
-        </div>
-    </div>
-</section>
-
-<section class="panel">
-    <h2>Configuraciones de pasajeros</h2>
-    <ul>
-        <li>Una cabina para dos adultos.</li>
-        <li>Una cabina para tres adultos.</li>
-        <li>Una cabina para cuatro adultos.</li>
-        <li>Dos cabinas con dos adultos en cada una.</li>
-        <li>Dos cabinas: una para dos adultos y otra para un adulto.</li>
-    </ul>
-    <p>Cada configuración será cotizada de forma independiente para identificar la oferta más conveniente disponible.</p>
-</section>
-
-<section>
-    <h2>Alianzas comerciales</h2>
-    <p>Buscamos integraciones autorizadas mediante APIs, fuentes de datos y programas de afiliación con navieras y agencias de viajes que acepten clientes internacionales, incluyendo residentes de Argentina.</p>
-    <p>Nuestra futura plataforma derivará potenciales clientes hacia las agencias participantes.</p>
-</section>
-
-<section class="notice">
-    <h2>Estado del proyecto</h2>
-    <p>Este proyecto se encuentra en desarrollo. Las búsquedas en vivo, los precios en tiempo real y los servicios de reserva todavía no están disponibles. Este sitio no procesa reservas ni pagos.</p>
-</section>
-
-</main>
-</div>
-
-<footer>
-    <strong>Global Cruise Price Finder</strong>
-    <p>Independent cruise price comparison project</p>
-    <p>Argentina · Latin America · Worldwide</p>
-    <p>© 2026 Global Cruise Price Finder</p>
-</footer>
-
+<section><h2>Sobre el proyecto</h2><p>Global Cruise Price Finder es un proyecto independiente, no comercial, operado por una sola persona para investigar viajes personales. Busca comparar precios mediante fuentes autorizadas. No vende viajes, deriva clientes a cambio de remuneración ni recibe comisiones.</p></section>
+<section><h2>Funcionalidades previstas</h2><div class="cards">
+<div class="card"><h3>🌎 Cruceros internacionales</h3><p>Salidas en los próximos 12 meses, de 7 a 30 noches. Se excluyen itinerarios sudamericanos salvo transatlánticos.</p></div>
+<div class="card"><h3>💰 Comparación de precios</h3><p>Precios de referencia y, cuando estén verificados, impuestos y cargos obligatorios.</p></div>
+<div class="card"><h3>🚢 Categorías de cabinas</h3><p>Interiores, exteriores, balcones y otras categorías disponibles.</p></div>
+<div class="card"><h3>👥 Ocupación flexible</h3><p>Comparación detallada a pedido cuando existan datos disponibles.</p></div>
+<div class="card"><h3>🎁 Beneficios promocionales</h3><p>Identificación de ofertas y beneficios de fidelidad disponibles.</p></div>
+<div class="card"><h3>📊 Seguimiento de precios</h3><p>Informes diarios privados y registros históricos.</p></div></div></section>
+<section class="panel"><h2>Configuraciones de pasajeros</h2><ul><li>Una cabina para dos adultos.</li><li>Una cabina para tres adultos.</li><li>Una cabina para cuatro adultos.</li><li>Dos cabinas con dos adultos en cada una.</li><li>Dos cabinas: una para dos adultos y otra para un adulto.</li></ul></section>
+<section class="notice"><h2>Estado del proyecto</h2><p>La automatización privada está en pruebas. Este sitio público informativo no ofrece búsquedas en vivo, reservas, pagos ni acceso a informes privados.</p></section>
+<section class="panel" id="privacidad"><h2>Política de privacidad</h2><p>Vigente desde el 14 de diciembre de 2026.</p><p>El sitio no tiene registro de usuarios, formularios, publicidad ni scripts de análisis añadidos por el proyecto. GitHub Pages aloja el sitio y puede procesar información técnica de las solicitudes conforme a su propia política de privacidad.</p><p>La aplicación privada utiliza Google OAuth y la API de Google Drive con el permiso drive.file para crear, leer y actualizar archivos específicos utilizados por la aplicación, incluidos los Excel de precios e históricos. La autorización está destinada únicamente al titular del proyecto. No se solicita acceso a todo su Drive, Gmail ni contactos.</p><p>Los datos de Google se utilizan únicamente para guardar y recuperar informes privados de investigación de cruceros. No se venden, publican, utilizan para publicidad ni transfieren a terceros para sus propios fines. Google Drive proporciona almacenamiento y GitHub Actions ejecuta la automatización privada. Las credenciales OAuth se guardan en los Secrets del repositorio de GitHub, no en este sitio.</p><p>Los informes se conservan para comparaciones históricas personales hasta que el titular los elimine. El titular puede borrar los informes en Drive y revocar el acceso desde las <a href="https://myaccount.google.com/connections">conexiones de su cuenta de Google</a>. Puede contactarse al titular mediante el correo de asistencia que figura en la pantalla de consentimiento OAuth.</p><p>El uso de información recibida de las APIs de Google respetará la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuarios de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p></section>
+<section class="panel" id="terminos"><h2>Términos de uso</h2><p>Este sitio es exclusivamente informativo. El proyecto es de investigación privada y no comercial; no es una agencia de viajes ni un servicio de reservas. Los precios pueden estar incompletos, desactualizados o sujetos a cambios. Verificá precios, elegibilidad, impuestos y condiciones con el proveedor antes de reservar. Las fuentes de datos están sujetas a sus propios términos y permisos. Los visitantes no tienen acceso a informes privados ni a datos de Google Drive.</p></section>
+</main></div>
+<footer><strong>Global Cruise Price Finder</strong><p id="footer-description">Personal, non-commercial cruise research project</p><p><a id="privacy-link" href="#privacy">Privacy policy</a> · <a id="terms-link" href="#terms">Terms of use</a></p><p>© 2026 Global Cruise Price Finder</p></footer>
 <script>
-function language(lang) {
-    document.getElementById("en").hidden = lang !== "en";
-    document.getElementById("es").hidden = lang !== "es";
-    document.documentElement.lang = lang;
-}
+function language(lang){document.getElementById('en').hidden=lang!=='en';document.getElementById('es').hidden=lang!=='es';document.documentElement.lang=lang;document.getElementById('footer-description').textContent=lang==='es'?'Proyecto personal de investigación de cruceros, no comercial':'Personal, non-commercial cruise research project';for(const [id,en,es,eh,sh] of [['privacy-link','Privacy policy','Política de privacidad','#privacy','#privacidad'],['terms-link','Terms of use','Términos de uso','#terms','#terminos']]){const a=document.getElementById(id);a.textContent=lang==='es'?es:en;a.href=lang==='es'?sh:eh;}}
+function followHash(){const h=location.hash;if(h==='#privacidad'||h==='#terminos')language('es');else if(h==='#privacy'||h==='#terms')language('en');const target=document.getElementById(h.slice(1));if(target)target.scrollIntoView();}window.addEventListener('hashchange',followHash);if(location.hash)followHash();
 </script>
-
 </body>
 </html>
